@@ -1,1 +1,10 @@
 Results of some simulations in graphical form (made using Excel):
+![](https://github.com/conwe007/Pandemic/blob/master/results/g3_i3.png)
+![](https://github.com/conwe007/Pandemic/blob/master/results/g3_i5.png)
+![](https://github.com/conwe007/Pandemic/blob/master/results/g3_i7.png)
+![](https://github.com/conwe007/Pandemic/blob/master/results/g5_i3.png)
+![](https://github.com/conwe007/Pandemic/blob/master/results/g5_i5.png)
+![](https://github.com/conwe007/Pandemic/blob/master/results/g5_i7.png)
+![](https://github.com/conwe007/Pandemic/blob/master/results/g7_i3.png)
+![](https://github.com/conwe007/Pandemic/blob/master/results/g7_i5.png)
+![](https://github.com/conwe007/Pandemic/blob/master/results/g7_i7.png)
